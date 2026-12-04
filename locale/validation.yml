@@ -53,6 +53,8 @@ validation:
   exists: '所选的 :attribute 无效。'
   extensions: ':attribute 文件扩展名必须是 :values 中的任一值。'
   file: ':attribute 必须是文件。'
+  file_too_large: ':attribute 过大。'
+  file_upload_failed: ':attribute 上传失败。'
   filled: ':attribute 不能为空。'
   gt:
     array: ':attribute 必须多于 :value 项。'

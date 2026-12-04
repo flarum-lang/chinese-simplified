@@ -2,6 +2,17 @@ CHANGELOG
 =========
 
 
+2.0.6 (XXXX-XX-XX)
+------------------
+
+**General changes**:
+
+* Updated validation translations (2 added).
+
+
+All changes: [2.0.5...2.0.6](https://github.com/flarum-lang/chinese-simplified/compare/2.0.5...2.0.6).
+
+
 2.0.5 (2026-12-02)
 ------------------
 

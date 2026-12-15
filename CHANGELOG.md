@@ -2,6 +2,19 @@ CHANGELOG
 =========
 
 
+2.0.7 (XXXX-XX-XX)
+------------------
+
+**Added support for new extensions**:
+
+* [`fof/secure-https`](https://github.com/FriendsOfFlarum/secure-https) (100% complete)
+* [`ianm/oauth-amazon`](https://github.com/imorland/flarum-ext-oauth-amazon) (100% complete)
+* [`ianm/oauth-twitch`](https://github.com/imorland/flarum-ext-oauth-twitch) (100% complete)
+
+
+All changes: [2.0.6...2.0.7](https://github.com/flarum-lang/chinese-simplified/compare/2.0.6...2.0.7).
+
+
 2.0.6 (2026-12-12)
 ------------------
 

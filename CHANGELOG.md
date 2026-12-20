@@ -2,6 +2,20 @@ CHANGELOG
 =========
 
 
+1.6.5 (XXXX-XX-XX)
+------------------
+
+**Added support for new extensions**:
+
+* [`kbexit/badge-labels`](https://linkrobins.com/Karl/flarum-badge-labels.git) (100% complete)
+* [`kbexit/birdseye`](https://linkrobins.com/Karl/flarum-birdseye.git) (98% complete)
+* [`kbexit/discussion-banners`](https://linkrobins.com/Karl/flarum-discussion-banners.git) (100% complete)
+* [`kbexit/link-gate`](https://linkrobins.com/Karl/flarum-link-gate.git) (100% complete)
+
+
+All changes: [1.6.4...1.6.5](https://github.com/flarum-lang/chinese-simplified/compare/1.6.4...1.6.5).
+
+
 1.6.4 (2026-11-23)
 ------------------
 

@@ -23,6 +23,6 @@ belong to the Day.js repository - they are picked up here after the next Day.js 
 
 - `locale/config.js` -> [`src/locale/zh-cn.js`](https://github.com/iamkun/dayjs/blob/dev/src/locale/zh-cn.js)
 
-`CHANGELOG.md`, the translation status in `README.md`, `AGENTS.md`, `CLAUDE.md`, `.gitattributes`, `.gitignore` and
-`composer.json` are also generated. Other files (like `extend.php` or `LICENSE`) are maintained in this repository
-as usual.
+`CHANGELOG.md`, parts of `README*.md` between `<!-- *-start -->` and `<!-- *-stop -->` comments, `AGENTS.md`,
+`CLAUDE.md`, `.gitattributes`, `.gitignore` and `composer.json` are also generated. Other files (like `extend.php` or
+`LICENSE`) are maintained in this repository as usual.

@@ -45,7 +45,7 @@ ianm-follow-users:
     filter:
       following: 已关注用户
     followed: 已关注
-    followers: '{count} 粉丝'
+    followers: 粉丝
     followers_link: 关注者
     index:
       follow_tag_button: '=> ianm-follow-users.lib.follow'

@@ -11,6 +11,11 @@ CHANGELOG
 * [`huseyinfiliz/sort-changer`](https://github.com/huseyinfiliz/sort-changer) (6% complete)
 
 
+**Updated translations for extensions**:
+
+* [`ianm/follow-users`](https://github.com/imorland/follow-users) (1 changed, 81% complete)
+
+
 All changes: [2.0.7...2.0.8](https://github.com/flarum-lang/chinese-simplified/compare/2.0.7...2.0.8).
 
 

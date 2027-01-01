@@ -2,6 +2,17 @@ CHANGELOG
 =========
 
 
+1.6.6 (XXXX-XX-XX)
+------------------
+
+**Updated translations for extensions**:
+
+* [`ianm/follow-users`](https://github.com/imorland/follow-users) (1 changed, 100% complete)
+
+
+All changes: [1.6.5...1.6.6](https://github.com/flarum-lang/chinese-simplified/compare/1.6.5...1.6.6).
+
+
 1.6.5 (2026-12-28)
 ------------------
 
